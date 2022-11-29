@@ -16,7 +16,7 @@
 
 라이브러리를 임포트해주고, dial_list 리스트를 생성해서 append를 통해 추가해주었다.<br>
 
-<img width="752" alt="스크린샷 2022-11-29 오전 9 27 01" src="[https://user-images.githubusercontent.com/117613849/204424687-8293bbb2-6820-4ddf-ada4-e23fa2555344.png">](https://user-images.githubusercontent.com/117613849/204424687-8293bbb2-6820-4ddf-ada4-e23fa2555344.png%22%3E)
+<img width="752" alt="스크린샷 2022-11-29 오전 9 27 01" src="https://user-images.githubusercontent.com/117613849/204431679-3994e072-9e2d-4013-8f57-a285f9c7047b.png">
 
 ----------------------------------------------------------------------------------------------------
 
@@ -47,9 +47,11 @@ okt
 
 처음 자연어처리 실습을 okt 분석기로 사용했었기에, 이번 분석에서도 해당 분석기와 Komoran을 함께 이용한 분석을 해보기로 결정했다.
 
-<img width="748" alt="스크린샷 2022-11-29 오전 9 27 36" src="[https://user-images.githubusercontent.com/117613849/204426111-d3c34f33-a341-43c7-9ba0-5148bf483ef8.png">](https://user-images.githubusercontent.com/117613849/204426111-d3c34f33-a341-43c7-9ba0-5148bf483ef8.png%22%3E)
+<img width="748" alt="스크린샷 2022-11-29 오전 9 27 36" src="https://user-images.githubusercontent.com/117613849/204431718-3dcb09f7-a09e-4a97-9624-e9fa3d9f5350.png">
 
-<img width="744" alt="스크린샷 2022-11-29 오전 9 28 14" src="https://user-images.githubusercontent.com/117613849/204426287-b470eacb-2b6c-4e25-b56d-b7f930512184.png">
+
+<img width="744" alt="스크린샷 2022-11-29 오전 9 28 14" src="https://user-images.githubusercontent.com/117613849/204431726-423db571-b5d0-4d75-bbf0-b67a1c6b941f.png">
+
 
 ----------------------------------------------------------------------------------------------------
 
